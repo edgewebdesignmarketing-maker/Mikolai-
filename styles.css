@@ -1,4 +1,17 @@
 /* =========================================================
+   Fonts — self-hosted, official files from github.com/google/fonts
+   Arvo (Anton Koovit, OFL) · Lato (Łukasz Dziedzic, OFL)
+   Arvo has no ľ ť ň ď ĺ ŕ, so only those 6 letters (+ capitals) come
+   from Roboto Slab (Apache 2.0), the closest slab serif. Licenses in /fonts.
+   ========================================================= */
+@font-face { font-family: "Arvo"; src: url("fonts/arvo-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Arvo"; src: url("fonts/arvo-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Arvo SK"; src: url("fonts/robotoslab-sk.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap;
+  unicode-range: U+010E-010F, U+0139-013A, U+013D-013E, U+0147-0148, U+0154-0155, U+0164-0165; }
+@font-face { font-family: "Lato"; src: url("fonts/lato-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Lato"; src: url("fonts/lato-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+
+/* =========================================================
    RE-SKIN TOKENS — change these per lead
    ========================================================= */
 :root {
@@ -16,7 +29,7 @@
   --c-on-action:  #141413;  /* dark text on orange = 5.6:1 */
 
   /* Type */
-  --f-display: "Arvo", Rockwell, Georgia, serif;          /* headlines */
+  --f-display: "Arvo", "Arvo SK", Rockwell, Georgia, serif;          /* headlines */
   --f-body:    "Lato", "Helvetica Neue", Arial, sans-serif; /* text + labels */
   --f-label:   var(--f-body);
 
@@ -26,7 +39,7 @@
   --t-md:  1.0625rem; /* 17 body */
   --t-lg:  1.25rem;   /* 20 */
   --t-xl:  1.5625rem; /* 25 */
-  --t-h1:  clamp(2.25rem, 1.2rem + 4.2vw, 4.5rem); /* 36 → 72 */
+  --t-h1:  clamp(2.125rem, 1.2rem + 3.8vw, 4rem); /* 34 → 64 */
 
   /* Spacing (8pt) */
   --s-1: 4px;  --s-2: 8px;  --s-3: 16px; --s-4: 24px; --s-5: 32px;
@@ -245,9 +258,9 @@ a { color: inherit; }
 .hero__title {
   font-family: var(--f-display);
   font-size: var(--t-h1);
-  font-weight: 400;
-  line-height: 1.08;
-  letter-spacing: -0.02em;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
   text-wrap: balance;
 }
 .hero__lead {
